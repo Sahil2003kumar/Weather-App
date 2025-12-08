@@ -1,6 +1,7 @@
-let apiUrl = "https://api.openweathermap.org/data/2.5/weather?&units=metric&q="
+let apiUrl = "Use your api key "
 let apiKey = "f552b914583f29b6c0e8864343e192da"
 
+//using api url of open weather api
 let temp = document.getElementById("temp")
 let city = document.getElementById('city')
 let humidity = document.getElementById('dh')
@@ -46,3 +47,53 @@ btn.addEventListener("click", () => {
     checkWeather(search.value)
 
 })
+
+//
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
