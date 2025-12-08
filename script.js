@@ -1,7 +1,10 @@
+// used your own api url 
 let apiUrl = "Use your api key "
-let apiKey = "f552b914583f29b6c0e8864343e192da"
+//used your own api key 
+let apiKey = "use your own api key "
 
-//using api url of open weather api
+//get element but there id 
+
 let temp = document.getElementById("temp")
 let city = document.getElementById('city')
 let humidity = document.getElementById('dh')
